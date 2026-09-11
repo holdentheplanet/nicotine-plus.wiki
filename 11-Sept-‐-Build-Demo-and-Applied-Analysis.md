@@ -71,3 +71,13 @@ classDiagram
     FileTransfer "1" -- "1" User : source
     FileTransfer "1" -- "1" User : destination
 ```
+
+## 4. Representational Gap
+
+
+Domain concept | Where it lives in the code | How close is the match?
+-- | -- | --
+Search | pynicotine/search.py — SearchRequest, Search | Close match. SearchRequest represents an individual search, while Search manages active searches.
+FileTransfer | pynicotine/transfers.py — Transfer; also downloads.py and uploads.py | Partial match. Transfer stores file, peer, status, speed, progress, and queue information. Sender/recipient roles depend on whether it is an upload or download.
+User | pynicotine/users.py — WatchedUser, Users; some related data in config.py | Poor match. User data is spread across several objects and dictionaries instead of one User object. IP, status, interests, and other information are stored separately.
+
