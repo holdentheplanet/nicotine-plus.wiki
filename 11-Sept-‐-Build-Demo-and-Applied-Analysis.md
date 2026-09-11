@@ -81,3 +81,9 @@ Search | pynicotine/search.py — SearchRequest, Search | Close match. SearchReq
 FileTransfer | pynicotine/transfers.py — Transfer; also downloads.py and uploads.py | Partial match. Transfer stores file, peer, status, speed, progress, and queue information. Sender/recipient roles depend on whether it is an upload or download.
 User | pynicotine/users.py — WatchedUser, Users; some related data in config.py | Poor match. User data is spread across several objects and dictionaries instead of one User object. IP, status, interests, and other information are stored separately.
 
+While I figure this poor match could be intentional for privacy, it costs the project some degree of legibility for those unfamiliar.
+
+## 5. Iteration in a Live Project
+
+Nicotine Plus is a mature project that largely accomplishes all the tasks it needs to. As such, its recent updates have become smaller than in the past. I will now read out the changelog from the most recent release, 3.3.10: " 1. Fixed file transfers not working ". This is not totally fair out of context, though, as that seems to have been a hotfix from 3.3.9 which, in addition to causing that bug, also fixed an edge case crash, marginally improved some UI tweaks, and fixed "minor inconsistencies". The point is that Nicotine Plus squarely fits into the Transition phase of development because it is not receiving brand new features and is rather fixing the odd bug that users report.
+
