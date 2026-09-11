@@ -27,7 +27,7 @@ During design, I would decide how those rules should be represented in the softw
 
 ## 3. Domain Model
 
-mermaid `classDiagram
+```mermaid classDiagram
     class Member {
         name
         joinDate
@@ -43,4 +43,4 @@ mermaid `classDiagram
     }
     Member "1" -- "0..*" Loan : holds
     Loan "1" -- "1" Book : isFor
-`
+```
