@@ -27,3 +27,4 @@ During design, I would decide how those rules should be represented in the softw
 
 ## 3. Domain Model
 
+![alt](www.github.com/holdentheplanet/nicotine-plus/MERMAID.md)
